@@ -2,6 +2,8 @@
 
 A hands-on lab demonstrating why a GraphQL BFF (Backend-for-Frontend) makes sense. The app is an e-commerce checkout page built in two phases so you can compare them side-by-side.
 
+https://github.com/user-attachments/assets/832c14e0-5eda-4ae0-acc8-a3c2fc91de2e
+
 ## Architecture
 
 ```
