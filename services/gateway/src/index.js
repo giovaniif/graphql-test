@@ -1,6 +1,5 @@
 import { ApolloServer } from '@apollo/server';
 import { expressMiddleware } from '@apollo/server/express4';
-import { json } from 'body-parser';
 import cors from 'cors';
 import express from 'express';
 
@@ -59,7 +58,7 @@ const app = express();
 const server = new ApolloServer({ typeDefs, resolvers });
 await server.start();
 
-app.use('/graphql', cors(), json(), expressMiddleware(server));
+app.use('/graphql', cors(), express.json(), expressMiddleware(server));
 
 app.listen(4000, () =>
   console.log('Gateway running on http://localhost:4000/graphql')
