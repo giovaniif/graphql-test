@@ -1,0 +1,18 @@
+services:
+  user-service:
+    build: ./services/user-service
+    ports:
+      - "3001:3001"
+
+  cart-service:
+    build: ./services/cart-service
+    ports:
+      - "3002:3002"
+
+  frontend:
+    build: ./frontend
+    ports:
+      - "5173:80"
+    depends_on:
+      - user-service
+      - cart-service
