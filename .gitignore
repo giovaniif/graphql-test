@@ -5,3 +5,4 @@ dist/
 __pycache__/
 *.pyc
 services/user-service/user-service
+**/__generated__/

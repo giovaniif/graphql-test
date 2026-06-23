@@ -2,8 +2,8 @@ function formatBRL(value) {
   return value.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 }
 
-export default function CartSummary({ cart }) {
-  const total = cart.items.reduce((sum, item) => sum + item.price * item.quantity, 0);
+export default function CartSummary({ cart, total: totalProp }) {
+  const total = totalProp ?? cart.items.reduce((sum, item) => sum + item.price * item.quantity, 0);
 
   return (
     <div className="cart-summary">

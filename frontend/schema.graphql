@@ -1,0 +1,17 @@
+type Item {
+  id: ID!
+  title: String!
+  price: Float!
+  quantity: Int!
+}
+
+type CheckoutDetails {
+  customerName: String!
+  deliveryCity: String!
+  items: [Item!]!
+  total: Float!
+}
+
+type Query {
+  checkout(userId: ID!, cartId: ID!): CheckoutDetails
+}

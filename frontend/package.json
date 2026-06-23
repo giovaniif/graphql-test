@@ -4,15 +4,20 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build",
+    "build": "relay-compiler && vite build",
     "preview": "vite preview --host"
   },
   "dependencies": {
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "react-relay": "^17.0.0",
+    "relay-runtime": "^17.0.0"
   },
   "devDependencies": {
     "@vitejs/plugin-react": "^4.3.1",
-    "vite": "^5.4.0"
+    "graphql": "^16.9.0",
+    "relay-compiler": "^17.0.0",
+    "vite": "^5.4.0",
+    "vite-plugin-relay": "^2.1.0"
   }
 }

@@ -4,6 +4,7 @@ COPY package.json .
 RUN npm install
 COPY . .
 RUN npm run build
+# npm run build = relay-compiler && vite build
 
 FROM nginx:alpine
 COPY --from=builder /app/dist /usr/share/nginx/html
